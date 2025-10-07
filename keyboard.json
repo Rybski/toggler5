@@ -1,0 +1,27 @@
+{
+  "keyboard_name": "toggler5",
+  "manufacturer": "Handwired",
+  "maintainer": "witan",
+  "processor": "RP2040",
+  "bootloader": "rp2040",
+
+  "usb": {
+    "vid": "0x4D52",
+    "pid": "0x0005",
+    "device_version": "0.0.1"
+  },
+
+  "matrix_pins": {
+    "direct": [
+      ["GP2", "GP3", "GP4", "GP5", "GP6"]
+    ]
+  },
+
+  "layouts": {
+    "LAYOUT_ortho_1x5": {
+      "layout": [
+        {"x":0, "y":0}, {"x":1, "y":0}, {"x":2, "y":0}, {"x":3, "y":0}, {"x":4, "y":0}
+      ]
+    }
+  }
+}
